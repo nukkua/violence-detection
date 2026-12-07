@@ -4,6 +4,12 @@ Amanu is a personal safety prototype for Android. When listening mode is on, the
 
 This repository contains only the Android client. It does not include the alert server or the audio analysis model. Amanu is not a substitute for emergency services.
 
+## Demo
+
+[![Live demo of Amanu detecting its wake phrase and uploading six audio windows](doc/demo.gif)](doc/demo.mp4)
+
+[Watch the MP4](doc/demo.mp4) to see Amanu detect `alerta` on an Android emulator and stream six 4-second WAV windows to a local FastAPI and PostgreSQL backend.
+
 ## Requirements
 
 - Android Studio with support for Android Gradle Plugin 8.12.3, or the Android SDK command-line tools.
